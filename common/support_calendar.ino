@@ -19,7 +19,7 @@
 */
 
 enum HistoPeriod                  { CALENDAR_PERIOD_DAY, CALENDAR_PERIOD_WEEK, CALENDAR_PERIOD_MONTH, CALENDAR_PERIOD_YEAR, CALENDAR_PERIOD_MAX };
-const char kHistoPeriod[] PROGMEM =      "Journée"    "|"     "Semaine"     "|"       "Mois"       "|"       "Année";                                 // units labels
+const char kCalendarPeriod[] PROGMEM =      "Journée"    "|"     "Semaine"     "|"       "Mois"       "|"       "Année";                                 // units labels
 
 // calculate number of days in given month
 uint8_t CalendarGetDaysInMonth (const uint16_t year, const uint8_t month)

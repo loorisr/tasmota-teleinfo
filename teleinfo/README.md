@@ -613,11 +613,12 @@ Voici la liste exhaustive des fichiers concernés :
 | tasmota/include/**tasmota_type.h** | Redefinition of teleinfo structure |
 | tasmota/tasmota_drv_driver/**xdrv_01_9_webserver.ino** | Add compilation target in footer  |
 | tasmota/tasmota_drv_driver/**xdrv_01_9_webserver_extension.ino** | Add cache management for page serving  |
+| tasmota/tasmota_support/**support_calendar.ino** | Calendar functions used by histogram |
 | tasmota/tasmota_drv_driver/**xdrv_98_00_teleinfo_data.ino** | Data structures used by teleinfo driver and modules |
 | tasmota/tasmota_drv_driver/**xdrv_98_01_teleinfo_tcp.ino** | Embedded TCP stream server |
 | tasmota/tasmota_drv_driver/**xdrv_98_02_teleinfo_graph.ino** | Teleinfo live graph provider |
 | tasmota/tasmota_drv_driver/**xdrv_98_03_teleinfo_histo.ino** | Teleinfo histogram provider |
-| tasmota/tasmota_drv_driver/**xdrv_98_04_teleinfo_relay.ino** | Management of relays according to periods and virtual relays  |
+| tasmota/tasmota_drv_driver/**xdrv_98_16_teleinfo_relay.ino** | Management of relays according to periods and virtual relays  |
 | tasmota/tasmota_drv_driver/**xdrv_98_05_teleinfo_homie.ino** | Teleinfo Homie protocol integration  |
 | tasmota/tasmota_drv_driver/**xdrv_98_06_teleinfo_domoticz.ino** | Teleinfo Domoticz integration  |
 | tasmota/tasmota_drv_driver/**xdrv_98_07_teleinfo_homeassistant.ino** | Teleinfo Home Assistant integration  |
